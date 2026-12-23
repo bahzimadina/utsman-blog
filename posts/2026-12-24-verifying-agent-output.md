@@ -1,45 +1,61 @@
 ---
-title: "Part 8: Verifying Agent Output — Trust, but Check"
+title: "Part 8: Verifying Agent Output — Don't Trust, Verify"
 date: 2026-12-24
 slug: verifying-agent-output
 lang: en
-pair: verifikasi-agen
-excerpt: "AI agents speak with total confidence, but confidence doesn't guarantee correctness. This article covers practical ways to verify agent output before it reaches anyone else."
-tags: [tutorial, ai-agent, verification]
+pair: memeriksa-hasil-kerja-agen
+excerpt: "The agent runs on its own and knows its boundaries. Now the quieter question: who checks its output, and how do you do it without turning it into another job."
+tags: [tutorial, ai-agent, verification, productivity]
 draft: false
 series: setup-ai-agent
-series_title: Menyiapkan Asisten AI Sendiri, Langkah demi Langkah
+series_title: Setting Up Your Own AI Assistant, Step by Step
 part: 8
 ---
 
-Part seven put up fences: who can give orders and what the agent shouldn't touch. Now we flip the coin. After the agent does its work and hands over the result — how do you know it's right?
+Part seven ended by pointing here: your agent runs on its own, knows its boundaries — but who checks its output?
 
-Modern AI agents are smooth talkers. Clean sentences, confident tone. The trap: that confidence has nothing to do with accuracy. A wrong agent still sounds like a professor with three decades of experience.
+This is the step people skip when they first use an AI assistant. They see a neat summary, clean language, and trust it right away. An agent can make mistakes just as neatly as it produces correct results. The more you rely on it, the less you tend to check.
 
-I once asked an agent to summarize a weekly meeting. Beautiful output — structured points, perfect opening and closing. One catch: three of the "key decisions" it listed were never discussed in that meeting. The agent invented them, and its invention voice was identical to its fact-reporting voice.
+## Three reasons you have to check
 
-## Don't test with the naked eye
+Not optional. Here is why.
 
-The most common mistake: scan quickly, feel satisfied, hit send. A well-written summary has hypnotic power — the cleaner the formatting, the weaker our urge to check it.
+Language models do not understand content. They arrange the most probable words, not the most correct ones. Ask how many donors gave last month, and the agent might answer with a number that sounds right — and is entirely made up.
 
-Build a new habit: every time the agent delivers something, ask yourself one question: "What could be wrong here?" If the agent summarized, spot-check one random point. If the agent calculated, recalculate one number. If the agent wrote code, run it first.
+Context drifts. Today the agent gets what you mean. Tomorrow, after ten other commands pile up in the history, "meeting summary" might become "summary of last month's meeting." Small shift, easy to miss in the first sentence.
 
-## Ask an agent to check an agent
+Then there are the tools. Since part five the agent can touch work apps — calendars, notes, archives. A small slip in a command can turn into a real action in a real app. One mistyped line, one message to the wrong group.
 
-Sounds odd, but it works. The first agent does the task. A second agent checks the first one's output. Same model underneath, but a different perspective catches things that never surface when only one agent works alone.
+The question is not whether the agent can be wrong. It is how soon you notice.
 
-This pattern is spreading fast. One agent writes, another critiques. One builds, another tests. It costs double, but the price of one escaped mistake often outweighs that check many times over.
+## Three error types that slip through
 
-## Verify what didn't change
+Not all errors weigh the same. These three get past most eyeballs.
 
-Agents rarely get everything wrong. The dangerous pattern: partly right, partly fabricated. First paragraph accurate, third paragraph nonsense. Our brains default to trust after two plausible sentences.
+Fact errors: wrong date, wrong name, mismatched number. Easiest to catch — as long as the original source is open beside you. Without it, they pass quietly.
 
-Focus on static data. Dates, names, counts, statuses. The small things that are easy to confirm but easiest to miss. If the agent says "three participants," open the list. If it says "yesterday afternoon," verify the timestamp.
+Format errors: the agent fills the wrong column, uses different punctuation, or writes a number in a format another app reads incorrectly. This is why uploads fail without a sound.
 
-## Bottom line: make it a habit
+Context errors: right content, wrong person. Or wrong time. Hardest to detect automatically, because the sentences themselves look fine.
 
-Verification isn't an extra step. It's the last step that doesn't get skipped. Like locking the door before bed — you don't think about it, you just do it.
+## Making verification part of the routine
 
-Start with one simple check this week. Pick one: verify dates, recalculate numbers, or re-read the source. Do it every time the agent hands something over. Once it's automatic, add another.
+One habit worth building: do not read the agent's output first. Open the source. A file, a calendar, a note — glance at it, then compare.
 
-Part nine will cover agent memory — how agents remember past conversations, how much they can store, and when to forget. Because an agent without memory is only half useful. 🧠
+If the output is a message headed to a group, read it as if you are receiving it. The first sentence often sounds fine. By the third, something usually feels off. That is the cheapest alarm you can install.
+
+For numbers or structured data, ask the agent for two things: the result, and where it got the data. If it cannot name a source, do not use the result. Simple rule, filters out a lot of noise.
+
+For agents running unattended since part six — morning briefs, weekly reports — trusting the output without routine checks is like leaving a key under the doormat. Add one verification step at the end of every automated task.
+
+Something as simple as: the agent checks whether the numbers are plausible. If not, it stays silent and sends nothing.
+
+The pattern: "before sending, make sure A, B, and C hold." An agent with this rule will hold back suspicious results. That beats a wrong message landing in a busy group.
+
+## Closing with a look ahead
+
+Verification is not about distrust. It is about respecting the agent's work enough to make sure the result is worth sending. Small distinction, real difference.
+
+This part completes part seven: there we drew the fence, here we check what goes through it. Two sides of the same coin — security and quality.
+
+With the agent running, bounded, and its output verified, part nine addresses the feature everyone asks about but few set up: long-term memory. How to keep what matters from conversations, so the agent does not start from zero every time you talk to it.
