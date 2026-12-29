@@ -3,7 +3,7 @@ title: "Tugas Rutin Tak Lagi Tertinggal: Kajadwalan dan Agén AI"
 date: 2026-12-30
 slug: otomasi-tugas-rutin
 lang: id
-pair: otomasi-tugas-rutin
+pair: otomasi-rutin-terjadwal
 excerpt: Cara sederhana mendelegasikan pekerjaan berulang ke agen AI yang selalu aktif setiap hari.
 tags: [produktivitas, otomasi, agen-ai]
 draft: false
